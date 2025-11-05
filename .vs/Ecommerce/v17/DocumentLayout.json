@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\my projects\\iti_project\\Ecommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66FAC01A-7141-4A13-BDDF-521CEF05687A}|Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|d:\\my projects\\iti_project\\ecommerce\\ecommerce.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66FAC01A-7141-4A13-BDDF-521CEF05687A}|Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|solutionrelative:ecommerce.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF72EA2B-1A17-41F6-82BB-1A6D84D38F09}|Ecommerce.Application\\Ecommerce.Application.csproj|d:\\my projects\\iti_project\\ecommerce\\ecommerce.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF72EA2B-1A17-41F6-82BB-1A6D84D38F09}|Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:ecommerce.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D65B000-9F3C-4217-862E-526E6AAA3F87}|Ecommerce.Domain\\Ecommerce.Domain.csproj|d:\\my projects\\iti_project\\ecommerce\\ecommerce.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D65B000-9F3C-4217-862E-526E6AAA3F87}|Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:ecommerce.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\my projects\\iti_project\\Ecommerce\\Ecommerce.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\my projects\\iti_project\\Ecommerce\\Ecommerce.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "Ecommerce.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:09:34.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\my projects\\iti_project\\Ecommerce\\Ecommerce.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Application\\Class1.cs",
+              "ToolTip": "D:\\my projects\\iti_project\\Ecommerce\\Ecommerce.Application\\Class1.cs",
+              "RelativeToolTip": "Ecommerce.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:08:59.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\my projects\\iti_project\\Ecommerce\\Ecommerce.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Domain\\Class1.cs",
+              "ToolTip": "D:\\my projects\\iti_project\\Ecommerce\\Ecommerce.Domain\\Class1.cs",
+              "RelativeToolTip": "Ecommerce.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:08:29.797Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
