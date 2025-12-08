@@ -1,0 +1,16 @@
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\bin\Debug\net8.0\Ecommerce.Application.deps.json
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\bin\Debug\net8.0\Ecommerce.Application.dll
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\bin\Debug\net8.0\Ecommerce.Application.pdb
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\bin\Debug\net8.0\Ecommerce.Domain.dll
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\bin\Debug\net8.0\Ecommerce.Domain.pdb
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.csproj.AssemblyReference.cache
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.AssemblyInfoInputs.cache
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.AssemblyInfo.cs
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.csproj.CoreCompileInputs.cache
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.sourcelink.json
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerc.C5F54E74.Up2Date
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.dll
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\refint\Ecommerce.Application.dll
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\Ecommerce.Application.pdb
+D:\my projects\iti_project\Ecommerce\Ecommerce.Application\obj\Debug\net8.0\ref\Ecommerce.Application.dll

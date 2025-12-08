@@ -1,0 +1,122 @@
+[
+  {
+    "Id": "a1111111-0000-4000-9000-000000000001",
+    "Name": "Classic Cotton T-Shirt",
+    "Description": "Unisex soft cotton T-shirt perfect for everyday wear.",
+    "Price": 299.99,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f001",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1001"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000002",
+    "Name": "Oversized Graphic Tee",
+    "Description": "Trendy oversized T-shirt with bold front print.",
+    "Price": 349.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f002",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1001"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000003",
+    "Name": "Sport Performance Tee",
+    "Description": "Breathable sports T-shirt ideal for workouts.",
+    "Price": 399.50,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f003",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1001"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000004",
+    "Name": "Fleece-Lined Hoodie",
+    "Description": "Warm unisex hoodie with soft fleece lining.",
+    "Price": 799.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f004",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1002"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000005",
+    "Name": "Minimalist Zip Hoodie",
+    "Description": "Simple, clean-look zip hoodie for everyday comfort.",
+    "Price": 899.99,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f005",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1002"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000006",
+    "Name": "Athletic Fit Joggers",
+    "Description": "Lightweight jogger pants with tapered fit.",
+    "Price": 599.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f006",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1003"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000007",
+    "Name": "High-Waisted Cargo Pants",
+    "Description": "Trendy cargo pants with large utility pockets.",
+    "Price": 749.99,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f007",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1003"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000008",
+    "Name": "Slim Fit Denim Pants",
+    "Description": "Classic slim-fit denim pants for everyday style.",
+    "Price": 699.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f008",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1003"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000009",
+    "Name": "Lightweight Windbreaker Jacket",
+    "Description": "Water-resistant windbreaker ideal for windy days.",
+    "Price": 999.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f003",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1004"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000010",
+    "Name": "Oversized Denim Jacket",
+    "Description": "Vintage-style oversized denim jacket.",
+    "Price": 1099.99,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f001",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1004"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000011",
+    "Name": "Puffer Winter Jacket",
+    "Description": "Thick insulated jacket for cold weather.",
+    "Price": 1499.50,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f004",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1004"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000012",
+    "Name": "Running Shoes",
+    "Description": "Lightweight running shoes designed for speed.",
+    "Price": 1299.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f003",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1005"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000013",
+    "Name": "Chunky Sneakers",
+    "Description": "Trendy chunky sneakers for a bold look.",
+    "Price": 1599.99,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f007",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1005"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000014",
+    "Name": "Classic Leather Boots",
+    "Description": "High durability leather boots for all-day wear.",
+    "Price": 1899.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f008",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1005"
+  },
+  {
+    "Id": "a1111111-0000-4000-9000-000000000015",
+    "Name": "Everyday Slip-On Shoes",
+    "Description": "Comfortable slip-on shoes suitable for everyday activities.",
+    "Price": 899.00,
+    "BrandId": "9f9c8f21-ea4b-4c32-bc89-2a57d996f005",
+    "CategoryId": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1005"
+  }
+]

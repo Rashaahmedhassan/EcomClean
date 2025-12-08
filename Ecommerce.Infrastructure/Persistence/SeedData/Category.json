@@ -1,0 +1,22 @@
+[
+  {
+    "Id": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1001",
+    "Name": "T-Shirts"
+  },
+  {
+    "Id": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1002",
+    "Name": "Hoodies"
+  },
+  {
+    "Id": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1003",
+    "Name": "Pants"
+  },
+  {
+    "Id": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1004",
+    "Name": "Jackets"
+  },
+  {
+    "Id": "3f2417c2-d5bb-4e3c-a620-9f5fbc1f1005",
+    "Name": "Shoes"
+  }
+]
